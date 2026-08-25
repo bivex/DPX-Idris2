@@ -1,0 +1,2833 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "DPX-Idris2",
+          "version": "0.1.0",
+          "informationUri": "https://github.com/bivex/DPX-Idris2",
+          "rules": [
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+              "name": "DEPENDENT_TYPE_FAMILY",
+              "shortDescription": {
+                "text": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+              },
+              "fullDescription": {
+                "text": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+              "name": "QUANTITATIVE_TYPE_THEORY_QTT",
+              "shortDescription": {
+                "text": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+              },
+              "fullDescription": {
+                "text": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_PAIR_SIGMA",
+              "name": "DEPENDENT_PAIR_SIGMA",
+              "shortDescription": {
+                "text": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+              },
+              "fullDescription": {
+                "text": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+              "name": "VIEW_DEPENDENT_PATTERN_MATCHING",
+              "shortDescription": {
+                "text": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+              },
+              "fullDescription": {
+                "text": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+              "name": "DECIDABLE_PROPERTY_PROOF",
+              "shortDescription": {
+                "text": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+              },
+              "fullDescription": {
+                "text": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+              "name": "PROPOSITIONAL_EQUALITY_PROOF",
+              "shortDescription": {
+                "text": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+              },
+              "fullDescription": {
+                "text": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+              "name": "DEPENDENT_TYPE_FACTORY",
+              "shortDescription": {
+                "text": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+              },
+              "fullDescription": {
+                "text": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+              },
+              "properties": {
+                "category": "creational",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+              "name": "SINGLETON_PROOF_WITNESS",
+              "shortDescription": {
+                "text": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+              },
+              "fullDescription": {
+                "text": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+              },
+              "properties": {
+                "category": "creational",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-INTERFACE_ADAPTER",
+              "name": "INTERFACE_ADAPTER",
+              "shortDescription": {
+                "text": "Adapter pattern adapting foreign types to interfaces via implementation declarations."
+              },
+              "fullDescription": {
+                "text": "Adapter pattern adapting foreign types to interfaces via implementation declarations."
+              },
+              "properties": {
+                "category": "structural",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+              "name": "ITERATOR_TRAVERSABLE_PIPELINE",
+              "shortDescription": {
+                "text": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+              },
+              "fullDescription": {
+                "text": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+              },
+              "properties": {
+                "category": "behavioral",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+              "name": "UNSAFE_BELIEVE_ME_HAZARD",
+              "shortDescription": {
+                "text": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+              },
+              "fullDescription": {
+                "text": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+              },
+              "properties": {
+                "category": "safety_hazards",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-MONOLITHIC_MODULE_SRP",
+              "name": "MONOLITHIC_MODULE_SRP",
+              "shortDescription": {
+                "text": "Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility."
+              },
+              "fullDescription": {
+                "text": "Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility."
+              },
+              "properties": {
+                "category": "solid_principles",
+                "confidence": "VERY_HIGH"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_family] detected on 'Fin': Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_family] detected on 'Pointwise': Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 303,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_family] detected on 'Vect': Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 14,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 104,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 344,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 360,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 385,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 410,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 263,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 268,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 915,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 920,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_PAIR_SIGMA",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[dependent_pair_sigma] detected on 'SigmaType': Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_PAIR_SIGMA",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[dependent_pair_sigma] detected on 'SigmaType': Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 396,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 23,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 121,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 234,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 342,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Socket.idr"
+                },
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 169,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 179,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 492,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 516,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 530,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 668,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 670,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 732,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1010,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1017,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1021,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 201,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 202,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 286,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 290,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 291,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 293,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 294,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 357,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 358,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1011,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1012,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 44,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 48,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 67,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 291,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 345,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 346,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 361,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 377,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 378,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 385,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 386,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 390,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 391,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 34,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 35,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 43,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 47,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 126,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 127,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 249,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 253,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 264,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 269,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 270,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 271,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 272,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 285,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 286,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 312,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 331,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 344,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 358,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 421,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 424,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 425,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 916,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 921,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1011,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1025,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_factory] detected on 'take': Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 112,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_factory] detected on 'drop': Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 118,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_factory] detected on 'replicate': Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 236,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 377,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 390,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 34,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 43,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 264,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 270,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 271,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 421,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 916,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-SINGLETON_PROOF_WITNESS",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[singleton_proof_witness] detected on 'SingletonWitness': Singleton value serving as canonical type-level proof witness (Refl, (), Unit)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 921,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-INTERFACE_ADAPTER",
+          "ruleIndex": 8,
+          "level": "note",
+          "message": {
+            "text": "[interface_adapter] detected on 'Injective FS': Adapter pattern adapting foreign types to interfaces via implementation declarations."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 51,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Socket.idr"
+                },
+                "region": {
+                  "startLine": 260,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Socket.idr"
+                },
+                "region": {
+                  "startLine": 285,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 430,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 431,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 432,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 437,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 470,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 476,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 502,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 947,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 980,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-ITERATOR_TRAVERSABLE_PIPELINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[iterator_traversable_pipeline] detected on 'TraversablePipeline': Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 981,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "[unsafe_believe_me_hazard] detected on 'believe_me': Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 250,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "[unsafe_believe_me_hazard] detected on 'believe_me': Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 263,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "[unsafe_believe_me_hazard] detected on 'believe_me': Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Socket.idr"
+                },
+                "region": {
+                  "startLine": 259,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-MONOLITHIC_MODULE_SRP",
+          "ruleIndex": 11,
+          "level": "note",
+          "message": {
+            "text": "[monolithic_module_srp] detected on 'Data.Fin': Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Fin.idr"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-MONOLITHIC_MODULE_SRP",
+          "ruleIndex": 11,
+          "level": "note",
+          "message": {
+            "text": "[monolithic_module_srp] detected on 'Network.Socket': Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Socket.idr"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-MONOLITHIC_MODULE_SRP",
+          "ruleIndex": 11,
+          "level": "note",
+          "message": {
+            "text": "[monolithic_module_srp] detected on 'Data.Vect': Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/real_world/Vect.idr"
+                },
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

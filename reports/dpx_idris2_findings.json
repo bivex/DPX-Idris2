@@ -1,0 +1,615 @@
+{
+  "target_path": "benchmarks/verified_financial_state_machine.idr",
+  "scanned_files_count": 1,
+  "execution_time_seconds": 0.0009,
+  "total_detections": 25,
+  "category_counts": {
+    "idris2_idiomatic": 18,
+    "linear_protocols": 2,
+    "creational": 1,
+    "behavioral": 1,
+    "safety_hazards": 3
+  },
+  "detections": [
+    {
+      "pattern_type": "dependent_type_family",
+      "category": "idris2_idiomatic",
+      "target_name": "Vect",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 6,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_TYPE_FAMILY",
+          "weight": 0.95,
+          "description": "Indexed dependent type family 'Vect' encodes compile-time structural invariants: Nat -> Type -> Type",
+          "location": "benchmarks/verified_financial_state_machine.idr:6:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_family",
+      "category": "idris2_idiomatic",
+      "target_name": "Session",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 21,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_TYPE_FAMILY",
+          "weight": 0.95,
+          "description": "Indexed dependent type family 'Session' encodes compile-time structural invariants: ProtocolState -> Type",
+          "location": "benchmarks/verified_financial_state_machine.idr:21:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 24,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'AuthSession : (0 user : String) -> Session Authenticated'",
+          "location": "benchmarks/verified_financial_state_machine.idr:24:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 31,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'Token : (1 handle : Int) -> Capability'",
+          "location": "benchmarks/verified_financial_state_machine.idr:31:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 66,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'stepTransition : (1 sess : Session Authenticated) -> (1 cap : Capability) -> Session TransactionPending'",
+          "location": "benchmarks/verified_financial_state_machine.idr:66:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "checkSettlePermitted",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 48,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'checkSettlePermitted' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:48:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "inspectBalanceVector",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 56,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'inspectBalanceVector' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:56:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "stepTransition",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 64,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'stepTransition' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:64:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "generateBalances",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 70,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'generateBalances' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:70:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "unsafeTransactionBypass",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 77,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'unsafeTransactionBypass' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:77:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_function_guarantee",
+      "category": "idris2_idiomatic",
+      "target_name": "unsafePurityBreach",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 81,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_TOTAL_FUNCTION",
+          "weight": 0.95,
+          "description": "Function 'unsafePurityBreach' verified total (%total / %covering) guaranteeing termination",
+          "location": "benchmarks/verified_financial_state_machine.idr:81:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_pair_sigma",
+      "category": "idris2_idiomatic",
+      "target_name": "SigmaType",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 43,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_PAIR_SIGMA",
+          "weight": 0.92,
+          "description": "Dependent pair (Sigma / DPair) existential quantification: 'findPositiveBalance : (n : Nat) -> Vect n Double -> Maybe (m : Nat ** Vect m Double)'",
+          "location": "benchmarks/verified_financial_state_machine.idr:43:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 59,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'inspectBalanceVector xs with (xs)'",
+          "location": "benchmarks/verified_financial_state_machine.idr:59:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 50,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'checkSettlePermitted : (s : ProtocolState) -> (target : ProtocolState) -> Dec (s = target)'",
+          "location": "benchmarks/verified_financial_state_machine.idr:50:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 52,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'Settled => Yes Refl'",
+          "location": "benchmarks/verified_financial_state_machine.idr:52:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 53,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: '_       => No (\\case Refl impossible)'",
+          "location": "benchmarks/verified_financial_state_machine.idr:53:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 52,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'Settled => Yes Refl'",
+          "location": "benchmarks/verified_financial_state_machine.idr:52:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 53,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '_       => No (\\case Refl impossible)'",
+          "location": "benchmarks/verified_financial_state_machine.idr:53:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "linear_resource_capability",
+      "category": "linear_protocols",
+      "target_name": "Int",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 31,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks.",
+      "evidence": [
+        {
+          "rule_name": "PROTOCOL_LINEAR_CAPABILITY",
+          "weight": 0.95,
+          "description": "1-multiplicity linear capability token 'Int' enforces linear lifecycle safety",
+          "location": "benchmarks/verified_financial_state_machine.idr:31:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "linear_resource_capability",
+      "category": "linear_protocols",
+      "target_name": "Capability",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 66,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks.",
+      "evidence": [
+        {
+          "rule_name": "PROTOCOL_LINEAR_CAPABILITY",
+          "weight": 0.95,
+          "description": "1-multiplicity linear capability token 'Capability' enforces linear lifecycle safety",
+          "location": "benchmarks/verified_financial_state_machine.idr:66:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_factory",
+      "category": "creational",
+      "target_name": "generateBalances",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 70,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_DEPENDENT_FACTORY",
+          "weight": 0.92,
+          "description": "Function 'generateBalances' acts as Factory constructing verified dependently indexed type: (n : Nat) -> Double -> Vect n Double",
+          "location": "benchmarks/verified_financial_state_machine.idr:70:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "total_finite_state_machine",
+      "category": "behavioral",
+      "target_name": "stepTransition",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 64,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Total verified state machine guaranteeing exhaustive event handling across all valid states.",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TOTAL_FSM",
+          "weight": 0.95,
+          "description": "Function 'stepTransition' acts as total verified finite state machine transition function",
+          "location": "benchmarks/verified_financial_state_machine.idr:64:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "unsafe_believe_me_hazard",
+      "category": "safety_hazards",
+      "target_name": "believe_me",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 80,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_UNSAFE_BELIEVE_ME",
+          "weight": 0.95,
+          "description": "Use of 'believe_me' / 'idris_crash' bypasses type checker verification, risking runtime segfaults: 'unsafeTransactionBypass amt = believe_me amt'",
+          "location": "benchmarks/verified_financial_state_machine.idr:80:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "partial_function_hazard",
+      "category": "safety_hazards",
+      "target_name": "unsafeTransactionBypass",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 77,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Explicit %partial annotation or unproven partiality risking non-termination and runtime crashes.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_PARTIAL_FUNCTION",
+          "weight": 0.92,
+          "description": "Function 'unsafeTransactionBypass' annotated '%partial', lacking termination or totality proof",
+          "location": "benchmarks/verified_financial_state_machine.idr:77:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "unsafe_perform_io_hazard",
+      "category": "safety_hazards",
+      "target_name": "unsafePerformIO",
+      "location": {
+        "file_path": "benchmarks/verified_financial_state_machine.idr",
+        "line_number": 85,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Unsafe IO execution via prim__unsafePerformIO breaking pure equational reasoning.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_UNSAFE_PERFORM_IO",
+          "weight": 0.95,
+          "description": "Direct unsafe IO bypass 'let val = prim__unsafePerformIO (pure 42)' compromises pure equational reasoning",
+          "location": "benchmarks/verified_financial_state_machine.idr:85:1"
+        }
+      ]
+    }
+  ]
+}

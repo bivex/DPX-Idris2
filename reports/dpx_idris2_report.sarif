@@ -1,0 +1,726 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "DPX-Idris2",
+          "version": "0.1.0",
+          "informationUri": "https://github.com/bivex/DPX-Idris2",
+          "rules": [
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+              "name": "DEPENDENT_TYPE_FAMILY",
+              "shortDescription": {
+                "text": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+              },
+              "fullDescription": {
+                "text": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+              "name": "QUANTITATIVE_TYPE_THEORY_QTT",
+              "shortDescription": {
+                "text": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+              },
+              "fullDescription": {
+                "text": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+              "name": "TOTAL_FUNCTION_GUARANTEE",
+              "shortDescription": {
+                "text": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+              },
+              "fullDescription": {
+                "text": "Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_PAIR_SIGMA",
+              "name": "DEPENDENT_PAIR_SIGMA",
+              "shortDescription": {
+                "text": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+              },
+              "fullDescription": {
+                "text": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+              "name": "VIEW_DEPENDENT_PATTERN_MATCHING",
+              "shortDescription": {
+                "text": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+              },
+              "fullDescription": {
+                "text": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+              "name": "DECIDABLE_PROPERTY_PROOF",
+              "shortDescription": {
+                "text": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+              },
+              "fullDescription": {
+                "text": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+              "name": "PROPOSITIONAL_EQUALITY_PROOF",
+              "shortDescription": {
+                "text": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+              },
+              "fullDescription": {
+                "text": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+              },
+              "properties": {
+                "category": "idris2_idiomatic",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-LINEAR_RESOURCE_CAPABILITY",
+              "name": "LINEAR_RESOURCE_CAPABILITY",
+              "shortDescription": {
+                "text": "1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks."
+              },
+              "fullDescription": {
+                "text": "1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks."
+              },
+              "properties": {
+                "category": "linear_protocols",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+              "name": "DEPENDENT_TYPE_FACTORY",
+              "shortDescription": {
+                "text": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+              },
+              "fullDescription": {
+                "text": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+              },
+              "properties": {
+                "category": "creational",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-TOTAL_FINITE_STATE_MACHINE",
+              "name": "TOTAL_FINITE_STATE_MACHINE",
+              "shortDescription": {
+                "text": "Total verified state machine guaranteeing exhaustive event handling across all valid states."
+              },
+              "fullDescription": {
+                "text": "Total verified state machine guaranteeing exhaustive event handling across all valid states."
+              },
+              "properties": {
+                "category": "behavioral",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+              "name": "UNSAFE_BELIEVE_ME_HAZARD",
+              "shortDescription": {
+                "text": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+              },
+              "fullDescription": {
+                "text": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+              },
+              "properties": {
+                "category": "safety_hazards",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-PARTIAL_FUNCTION_HAZARD",
+              "name": "PARTIAL_FUNCTION_HAZARD",
+              "shortDescription": {
+                "text": "Explicit %partial annotation or unproven partiality risking non-termination and runtime crashes."
+              },
+              "fullDescription": {
+                "text": "Explicit %partial annotation or unproven partiality risking non-termination and runtime crashes."
+              },
+              "properties": {
+                "category": "safety_hazards",
+                "confidence": "VERY_HIGH"
+              }
+            },
+            {
+              "id": "DPX-IDRIS2-UNSAFE_PERFORM_IO_HAZARD",
+              "name": "UNSAFE_PERFORM_IO_HAZARD",
+              "shortDescription": {
+                "text": "Unsafe IO execution via prim__unsafePerformIO breaking pure equational reasoning."
+              },
+              "fullDescription": {
+                "text": "Unsafe IO execution via prim__unsafePerformIO breaking pure equational reasoning."
+              },
+              "properties": {
+                "category": "safety_hazards",
+                "confidence": "VERY_HIGH"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_family] detected on 'Vect': Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FAMILY",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_family] detected on 'Session': Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 21,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-QUANTITATIVE_TYPE_THEORY_QTT",
+          "ruleIndex": 1,
+          "level": "note",
+          "message": {
+            "text": "[quantitative_type_theory_qtt] detected on 'QTTMultiplicity': Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'checkSettlePermitted': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 48,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'inspectBalanceVector': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 56,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'stepTransition': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 64,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'generateBalances': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 70,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'unsafeTransactionBypass': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 77,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FUNCTION_GUARANTEE",
+          "ruleIndex": 2,
+          "level": "note",
+          "message": {
+            "text": "[total_function_guarantee] detected on 'unsafePurityBreach': Totality assertion (%total / %covering) guaranteeing function termination and complete pattern coverage."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 81,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_PAIR_SIGMA",
+          "ruleIndex": 3,
+          "level": "note",
+          "message": {
+            "text": "[dependent_pair_sigma] detected on 'SigmaType': Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 43,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-VIEW_DEPENDENT_PATTERN_MATCHING",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "[view_dependent_pattern_matching] detected on 'DependentView': Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 59,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 50,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DECIDABLE_PROPERTY_PROOF",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "[decidable_property_proof] detected on 'DecidableProof': Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 53,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PROPOSITIONAL_EQUALITY_PROOF",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "[propositional_equality_proof] detected on 'EqualityWitness': Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 53,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-LINEAR_RESOURCE_CAPABILITY",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[linear_resource_capability] detected on 'Int': 1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-LINEAR_RESOURCE_CAPABILITY",
+          "ruleIndex": 7,
+          "level": "note",
+          "message": {
+            "text": "[linear_resource_capability] detected on 'Capability': 1-multiplicity capability token (1 cap : Capability) preventing double-free, use-after-free, or leaks."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-DEPENDENT_TYPE_FACTORY",
+          "ruleIndex": 8,
+          "level": "note",
+          "message": {
+            "text": "[dependent_type_factory] detected on 'generateBalances': Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 70,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-TOTAL_FINITE_STATE_MACHINE",
+          "ruleIndex": 9,
+          "level": "note",
+          "message": {
+            "text": "[total_finite_state_machine] detected on 'stepTransition': Total verified state machine guaranteeing exhaustive event handling across all valid states."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 64,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-UNSAFE_BELIEVE_ME_HAZARD",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "[unsafe_believe_me_hazard] detected on 'believe_me': Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 80,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-PARTIAL_FUNCTION_HAZARD",
+          "ruleIndex": 11,
+          "level": "error",
+          "message": {
+            "text": "[partial_function_hazard] detected on 'unsafeTransactionBypass': Explicit %partial annotation or unproven partiality risking non-termination and runtime crashes."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 77,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "DPX-IDRIS2-UNSAFE_PERFORM_IO_HAZARD",
+          "ruleIndex": 12,
+          "level": "error",
+          "message": {
+            "text": "[unsafe_perform_io_hazard] detected on 'unsafePerformIO': Unsafe IO execution via prim__unsafePerformIO breaking pure equational reasoning."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/verified_financial_state_machine.idr"
+                },
+                "region": {
+                  "startLine": 85,
+                  "startColumn": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

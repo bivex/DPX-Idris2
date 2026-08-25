@@ -1,0 +1,3040 @@
+{
+  "target_path": "benchmarks/real_world/Fin.idr",
+  "scanned_files_count": 4,
+  "execution_time_seconds": 0.0071,
+  "total_detections": 126,
+  "category_counts": {
+    "idris2_idiomatic": 89,
+    "creational": 18,
+    "structural": 1,
+    "behavioral": 12,
+    "safety_hazards": 3,
+    "solid_principles": 3
+  },
+  "detections": [
+    {
+      "pattern_type": "dependent_type_family",
+      "category": "idris2_idiomatic",
+      "target_name": "Fin",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 18,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_TYPE_FAMILY",
+          "weight": 0.95,
+          "description": "Indexed dependent type family 'Fin' encodes compile-time structural invariants: (n : Nat) -> Type",
+          "location": "benchmarks/real_world/Fin.idr:18:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_family",
+      "category": "idris2_idiomatic",
+      "target_name": "Pointwise",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 303,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_TYPE_FAMILY",
+          "weight": 0.95,
+          "description": "Indexed dependent type family 'Pointwise' encodes compile-time structural invariants: Fin m -> Fin n -> Type",
+          "location": "benchmarks/real_world/Fin.idr:303:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_family",
+      "category": "idris2_idiomatic",
+      "target_name": "Vect",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 14,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Indexed dependent type family (e.g. Vect n a, Fin n) enforcing compile-time data structural invariants.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_TYPE_FAMILY",
+          "weight": 0.95,
+          "description": "Indexed dependent type family 'Vect' encodes compile-time structural invariants: (len : Nat) -> (elem : Type) -> Type",
+          "location": "benchmarks/real_world/Vect.idr:14:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 25,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'coerce : {n : Nat} -> (0 eq : m = n) -> Fin m -> Fin n -- TODO: make linear'",
+          "location": "benchmarks/real_world/Fin.idr:25:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 104,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'weakenN : (0 n : Nat) -> Fin m -> Fin (m + n)'",
+          "location": "benchmarks/real_world/Fin.idr:104:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 344,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'coerceEq : {k : Fin m} -> (0 eq : m = n) -> coerce eq k ~~~ k'",
+          "location": "benchmarks/real_world/Fin.idr:344:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 360,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'congLast : {m : Nat} -> (0 _ : m = n) -> last {n=m} ~~~ last {n}'",
+          "location": "benchmarks/real_world/Fin.idr:360:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 385,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): '(0 eq : m === n) -> k ~~~ l -> k === rewrite eq in l'",
+          "location": "benchmarks/real_world/Fin.idr:385:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 410,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'weakenNNeutral : (0 m : Nat) -> (k : Fin n) -> weakenN m k ~~~ k'",
+          "location": "benchmarks/real_world/Fin.idr:410:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 263,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'replaceAtSameIndex : (xs : Vect n a) -> (i : Fin n) -> (0 y : a) -> index i (replaceAt i y xs) = y'",
+          "location": "benchmarks/real_world/Vect.idr:263:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 268,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'replaceAtDiffIndexPreserves : (xs : Vect n a) -> (i, j : Fin n) -> Not (i = j) -> (0 y : a) -> index i (replaceAt j y xs) = index i xs'",
+          "location": "benchmarks/real_world/Vect.idr:268:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 915,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'zipWithIndexLinear : (0 f : _) -> (xs, ys : Vect n a) -> (i : Fin n) -> index i (zipWith f xs ys) = f (index i xs) (index i ys)'",
+          "location": "benchmarks/real_world/Vect.idr:915:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "quantitative_type_theory_qtt",
+      "category": "idris2_idiomatic",
+      "target_name": "QTTMultiplicity",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 920,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Idris 2 QTT multiplicities (0 erased proofs, 1 linear resource tracking, omega unrestricted).",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_QTT_MULTIPLICITY",
+          "weight": 0.95,
+          "description": "Quantitative Type Theory multiplicity annotation (0 erased / 1 linear): 'zipWith3IndexLinear : (0 f : _) -> (xs, ys, zs : Vect n a) -> (i : Fin n) -> index i (zipWith3 f xs ys zs) = f (index i xs) (index i ys) (index i zs)'",
+          "location": "benchmarks/real_world/Vect.idr:920:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_pair_sigma",
+      "category": "idris2_idiomatic",
+      "target_name": "SigmaType",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 3,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_PAIR_SIGMA",
+          "weight": 0.92,
+          "description": "Dependent pair (Sigma / DPair) existential quantification: 'import Data.DPair'",
+          "location": "benchmarks/real_world/Vect.idr:3:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_pair_sigma",
+      "category": "idris2_idiomatic",
+      "target_name": "SigmaType",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 396,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent pair (x : A ** P x) packing existential witness and dependent invariant proof.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DEPENDENT_PAIR_SIGMA",
+          "weight": 0.92,
+          "description": "Dependent pair (Sigma / DPair) existential quantification: 'mapMaybe : (f : a -> Maybe b) -> (xs : Vect len a) -> (m : Nat ** Vect m b)'",
+          "location": "benchmarks/real_world/Vect.idr:396:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 23,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Coerce between Fins with equal indices'",
+          "location": "benchmarks/real_world/Fin.idr:23:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 121,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'strengthen {n = S _} (FS p) with (strengthen p)'",
+          "location": "benchmarks/real_world/Fin.idr:121:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 234,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'integerLessThanNat x n with (x < the Integer 0)'",
+          "location": "benchmarks/real_world/Fin.idr:234:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 342,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Pointwise equality is compatible with coerce'",
+          "location": "benchmarks/real_world/Fin.idr:342:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Socket.idr",
+        "line_number": 16,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Creates a UNIX socket with the given family, socket type and protocol'",
+          "location": "benchmarks/real_world/Socket.idr:16:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 169,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Replace an element at a particular index with another'",
+          "location": "benchmarks/real_world/Vect.idr:169:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 179,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Replace the element at a particular index with the result of applying a function to it'",
+          "location": "benchmarks/real_world/Vect.idr:179:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 492,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| starts the fold with the element preceding it.'",
+          "location": "benchmarks/real_world/Vect.idr:492:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 516,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| starts the fold with the element following it.'",
+          "location": "benchmarks/real_world/Vect.idr:516:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 530,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| Find the association of some key with a user-provided comparison'",
+          "location": "benchmarks/real_world/Vect.idr:530:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 668,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'nubByImpl acc p (x::xs) with (elemBy p x acc)'",
+          "location": "benchmarks/real_world/Vect.idr:668:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 670,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'nubByImpl acc p (x :: xs) | False with (nubByImpl (x::acc) p xs)'",
+          "location": "benchmarks/real_world/Vect.idr:670:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 732,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'splitAt (S k) (x :: xs) with (splitAt k {m} xs)'",
+          "location": "benchmarks/real_world/Vect.idr:732:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1010,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'exactLength {m} len xs with (decEq m len)'",
+          "location": "benchmarks/real_world/Vect.idr:1010:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1017,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: '||| @xs the vector with the desired length'",
+          "location": "benchmarks/real_world/Vect.idr:1017:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "view_dependent_pattern_matching",
+      "category": "idris2_idiomatic",
+      "target_name": "DependentView",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1021,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Dependent view pattern matching (with (...) syntax) decomposing data into specialized forms.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_VIEW_PATTERN_MATCHING",
+          "weight": 0.92,
+          "description": "Dependent view pattern matching with-clause in line: 'overLength n xs with (cmp m n)'",
+          "location": "benchmarks/real_world/Vect.idr:1021:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 201,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'Yes prf => Just $ natToFinLT x'",
+          "location": "benchmarks/real_world/Fin.idr:201:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 202,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'No contra => Nothing'",
+          "location": "benchmarks/real_world/Fin.idr:202:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 286,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: '-- DecEq'",
+          "location": "benchmarks/real_world/Fin.idr:286:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 290,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'DecEq (Fin n) where'",
+          "location": "benchmarks/real_world/Fin.idr:290:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 291,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'decEq FZ FZ = Yes Refl'",
+          "location": "benchmarks/real_world/Fin.idr:291:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 293,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'decEq FZ (FS f) = No absurd'",
+          "location": "benchmarks/real_world/Fin.idr:293:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 294,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'decEq (FS f) FZ = No absurd'",
+          "location": "benchmarks/real_world/Fin.idr:294:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 357,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'DecEq a => DecEq (Vect n a) where'",
+          "location": "benchmarks/real_world/Vect.idr:357:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 358,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'decEq []      []      = Yes Refl'",
+          "location": "benchmarks/real_world/Vect.idr:358:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1011,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'exactLength {m = m} m xs | (Yes Refl) = Just xs'",
+          "location": "benchmarks/real_world/Vect.idr:1011:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "decidable_property_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "DecidableProof",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1012,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Constructive decidability proof (Dec (x = y) / DecEq) providing computational decision procedure.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_DECIDABLE_PROPERTY",
+          "weight": 0.95,
+          "description": "Constructive decidability decision procedure in line: 'exactLength {m = m} len xs | (No contra) = Nothing'",
+          "location": "benchmarks/real_world/Vect.idr:1012:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 40,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'uninhabited Refl impossible'",
+          "location": "benchmarks/real_world/Fin.idr:40:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 44,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'uninhabited Refl impossible'",
+          "location": "benchmarks/real_world/Fin.idr:44:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 48,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'uninhabited Refl @{nm} = uninhabited Refl @{nm}'",
+          "location": "benchmarks/real_world/Fin.idr:48:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 52,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:52:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 65,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'finToNatInjective FZ     FZ     _    = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:65:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 66,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'finToNatInjective (FS _) FZ     Refl impossible'",
+          "location": "benchmarks/real_world/Fin.idr:66:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 67,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'finToNatInjective FZ     (FS _) Refl impossible'",
+          "location": "benchmarks/real_world/Fin.idr:67:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 69,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'cong FS $ finToNatInjective m n $ injective prf'",
+          "location": "benchmarks/real_world/Fin.idr:69:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 291,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'decEq FZ FZ = Yes Refl'",
+          "location": "benchmarks/real_world/Fin.idr:291:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 345,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'coerceEq {k = FZ} Refl = FZ'",
+          "location": "benchmarks/real_world/Fin.idr:345:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 346,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'coerceEq {k = FS k} Refl = FS (coerceEq _)'",
+          "location": "benchmarks/real_world/Fin.idr:346:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 361,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'congLast Refl = reflexive'",
+          "location": "benchmarks/real_world/Fin.idr:361:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 377,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'homoPointwiseIsEqual FZ = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:377:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 378,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'homoPointwiseIsEqual (FS prf) = cong FS (homoPointwiseIsEqual prf)'",
+          "location": "benchmarks/real_world/Fin.idr:378:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 385,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '(0 eq : m === n) -> k ~~~ l -> k === rewrite eq in l'",
+          "location": "benchmarks/real_world/Fin.idr:385:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 386,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'hetPointwiseIsTransport Refl = homoPointwiseIsEqual'",
+          "location": "benchmarks/real_world/Fin.idr:386:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 390,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'finToNatQuotient FZ = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:390:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 391,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'finToNatQuotient (FS prf) = cong S (finToNatQuotient prf)'",
+          "location": "benchmarks/real_world/Fin.idr:391:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 34,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'lengthCorrect []        = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:34:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 35,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'lengthCorrect (_ :: xs) = rewrite lengthCorrect xs in Refl'",
+          "location": "benchmarks/real_world/Vect.idr:35:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 39,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:39:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 43,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:43:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 47,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'biinjective Refl = (Refl, Refl)'",
+          "location": "benchmarks/real_world/Vect.idr:47:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 55,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'invertVectZ [] = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:55:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 78,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'invertVectS (_ :: _) = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:78:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 126,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'drop' 0 xs = rewrite minusZeroRight l in xs'",
+          "location": "benchmarks/real_world/Vect.idr:126:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 127,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'drop' (S k) [] = rewrite minusZeroLeft (S k) in []'",
+          "location": "benchmarks/real_world/Vect.idr:127:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 249,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'mergeBy _ xs [] = rewrite plusZeroRightNeutral n in xs'",
+          "location": "benchmarks/real_world/Vect.idr:249:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 253,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '_  => rewrite sym (plusSuccRightSucc k k') in'",
+          "location": "benchmarks/real_world/Vect.idr:253:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 264,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'replaceAtSameIndex (_::_) FZ     _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:264:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 269,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'replaceAtDiffIndexPreserves (_::_) FZ     FZ     co _ = absurd $ co Refl'",
+          "location": "benchmarks/real_world/Vect.idr:269:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 270,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'replaceAtDiffIndexPreserves (_::_) FZ     (FS _) _  _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:270:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 271,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'replaceAtDiffIndexPreserves (_::_) (FS _) FZ     _  _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:271:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 272,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'replaceAtDiffIndexPreserves (_::_) (FS z) (FS w) co y = replaceAtDiffIndexPreserves _ z w (\\zw => co $ cong FS zw) y'",
+          "location": "benchmarks/real_world/Vect.idr:272:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 285,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'reverseOnto {n}         acc []        = rewrite plusZeroRightNeutral n in acc'",
+          "location": "benchmarks/real_world/Vect.idr:285:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 286,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'reverseOnto {n} {m=S m} acc (x :: xs) = rewrite sym $ plusSuccRightSucc n m'",
+          "location": "benchmarks/real_world/Vect.idr:286:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 312,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'intersperse' {n=S n} sep (x::xs) = rewrite sym $ plusSuccRightSucc n n'",
+          "location": "benchmarks/real_world/Vect.idr:312:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 331,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'rewrite (plusSuccRightSucc (length xs) len) in'",
+          "location": "benchmarks/real_world/Vect.idr:331:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 344,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'rewrite (sym $ plusZeroRightNeutral (length l)) in'",
+          "location": "benchmarks/real_world/Vect.idr:344:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 358,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'decEq []      []      = Yes Refl'",
+          "location": "benchmarks/real_world/Vect.idr:358:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 421,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'foldrImplGoLemma z []        f e go = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:421:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 424,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '~~ go ((f z) (foldrImpl f e (f y) ys))   ... (cong go (sym (foldrImplGoLemma y ys f e (f z))))'",
+          "location": "benchmarks/real_world/Vect.idr:424:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 425,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '~~ (go . (f z)) (foldrImpl f e (f y) ys) ... (cong go Refl)'",
+          "location": "benchmarks/real_world/Vect.idr:425:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 916,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'zipWithIndexLinear _ (_::xs) (_::ys) FZ     = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:916:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 921,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'zipWith3IndexLinear _ (_::xs) (_::ys) (_::zs) FZ     = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:921:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1011,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: 'exactLength {m = m} m xs | (Yes Refl) = Just xs'",
+          "location": "benchmarks/real_world/Vect.idr:1011:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "propositional_equality_proof",
+      "category": "idris2_idiomatic",
+      "target_name": "EqualityWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1025,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Propositional equality proof witness (x = y / Refl / cong / sym / trans) demonstrating formal equivalence.",
+      "evidence": [
+        {
+          "rule_name": "IDRIS2_PROPOSITIONAL_EQUALITY",
+          "weight": 0.95,
+          "description": "Propositional equality witness or proof combinator in line: '= Just (S x ** rewrite plusCommutative (S x) n in xs)'",
+          "location": "benchmarks/real_world/Vect.idr:1025:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_factory",
+      "category": "creational",
+      "target_name": "take",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 112,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_DEPENDENT_FACTORY",
+          "weight": 0.92,
+          "description": "Function 'take' acts as Factory constructing verified dependently indexed type: (n : Nat) -> (xs : Stream a) -> Vect n a",
+          "location": "benchmarks/real_world/Vect.idr:112:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_factory",
+      "category": "creational",
+      "target_name": "drop",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 118,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_DEPENDENT_FACTORY",
+          "weight": 0.92,
+          "description": "Function 'drop' acts as Factory constructing verified dependently indexed type: (n : Nat) -> Vect (n + m) elem -> Vect m elem",
+          "location": "benchmarks/real_world/Vect.idr:118:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "dependent_type_factory",
+      "category": "creational",
+      "target_name": "replicate",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 236,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Factory pattern constructing verified dependently indexed data structures (e.g. replicate, generate).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_DEPENDENT_FACTORY",
+          "weight": 0.92,
+          "description": "Function 'replicate' acts as Factory constructing verified dependently indexed type: (len : Nat) -> (x : elem) -> Vect len elem",
+          "location": "benchmarks/real_world/Vect.idr:236:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 52,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:52:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 65,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'finToNatInjective FZ     FZ     _    = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:65:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 377,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'homoPointwiseIsEqual FZ = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:377:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 390,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'finToNatQuotient FZ = Refl'",
+          "location": "benchmarks/real_world/Fin.idr:390:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 34,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'lengthCorrect []        = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:34:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 39,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:39:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 43,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'injective Refl = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:43:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 55,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'invertVectZ [] = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:55:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 78,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'invertVectS (_ :: _) = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:78:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 264,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'replaceAtSameIndex (_::_) FZ     _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:264:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 270,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'replaceAtDiffIndexPreserves (_::_) FZ     (FS _) _  _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:270:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 271,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'replaceAtDiffIndexPreserves (_::_) (FS _) FZ     _  _ = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:271:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 421,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'foldrImplGoLemma z []        f e go = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:421:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 916,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'zipWithIndexLinear _ (_::xs) (_::ys) FZ     = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:916:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "singleton_proof_witness",
+      "category": "creational",
+      "target_name": "SingletonWitness",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 921,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.92,
+        "percentage": 92,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Singleton value serving as canonical type-level proof witness (Refl, (), Unit).",
+      "evidence": [
+        {
+          "rule_name": "CREATIONAL_SINGLETON_WITNESS",
+          "weight": 0.92,
+          "description": "Singleton proof witness instantiated in line: 'zipWith3IndexLinear _ (_::xs) (_::ys) (_::zs) FZ     = Refl'",
+          "location": "benchmarks/real_world/Vect.idr:921:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "interface_adapter",
+      "category": "structural",
+      "target_name": "Injective FS",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 51,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Adapter pattern adapting foreign types to interfaces via implementation declarations.",
+      "evidence": [
+        {
+          "rule_name": "STRUCTURAL_INTERFACE_ADAPTER",
+          "weight": 0.9,
+          "description": "Implementation adapts type 'FS' to interface 'Injective'",
+          "location": "benchmarks/real_world/Fin.idr:51:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Socket.idr",
+        "line_number": 260,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'traverse_ (uncurry (setBits8 buffer)) (zip [0..len'] bytes)'",
+          "location": "benchmarks/real_world/Socket.idr:260:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Socket.idr",
+        "line_number": 285,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'bytes <- traverse (getBits8 buffer) [0..((cast ret)-1)]'",
+          "location": "benchmarks/real_world/Socket.idr:285:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 430,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'foldr f e xs = foldrImpl f e id xs'",
+          "location": "benchmarks/real_world/Vect.idr:430:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 431,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'foldl f z [] = z'",
+          "location": "benchmarks/real_world/Vect.idr:431:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 432,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'foldl f z (x :: xs) = foldl f (f z x) xs'",
+          "location": "benchmarks/real_world/Vect.idr:432:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 437,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'foldMap f = foldl (\\acc, elem => acc <+> f elem) neutral'",
+          "location": "benchmarks/real_world/Vect.idr:437:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 470,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'foldl1 f (x::xs) = foldl f x xs'",
+          "location": "benchmarks/real_world/Vect.idr:470:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 476,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: '||| The scanr function is similar to foldr, but returns all the intermediate'",
+          "location": "benchmarks/real_world/Vect.idr:476:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 502,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: '||| The scanl function is similar to foldl, but returns all the intermediate'",
+          "location": "benchmarks/real_world/Vect.idr:502:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 947,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: '||| This is like zipping all the inner `Vect`s together and is equivalent to `traverse id` (`transposeTraverse`).'",
+          "location": "benchmarks/real_world/Vect.idr:947:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 980,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'traverse f []        = pure []'",
+          "location": "benchmarks/real_world/Vect.idr:980:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "iterator_traversable_pipeline",
+      "category": "behavioral",
+      "target_name": "TraversablePipeline",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 981,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "percentage": 90,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Higher-order iterator pipeline traversing dependent containers (traverse, for_, foldl).",
+      "evidence": [
+        {
+          "rule_name": "BEHAVIORAL_TRAVERSABLE_PIPELINE",
+          "weight": 0.9,
+          "description": "Higher-order traversable iterator pipeline in line: 'traverse f (x :: xs) = [| f x :: traverse f xs |]'",
+          "location": "benchmarks/real_world/Vect.idr:981:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "unsafe_believe_me_hazard",
+      "category": "safety_hazards",
+      "target_name": "believe_me",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 250,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_UNSAFE_BELIEVE_ME",
+          "weight": 0.95,
+          "description": "Use of 'believe_me' / 'idris_crash' bypasses type checker verification, risking runtime segfaults: 'lemma oh = believe_me oh'",
+          "location": "benchmarks/real_world/Fin.idr:250:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "unsafe_believe_me_hazard",
+      "category": "safety_hazards",
+      "target_name": "believe_me",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 263,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_UNSAFE_BELIEVE_ME",
+          "weight": 0.95,
+          "description": "Use of 'believe_me' / 'idris_crash' bypasses type checker verification, risking runtime segfaults: '{prf = believe_me {a=IsJust (Just val')} ItIsJust}'",
+          "location": "benchmarks/real_world/Fin.idr:263:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "unsafe_believe_me_hazard",
+      "category": "safety_hazards",
+      "target_name": "believe_me",
+      "location": {
+        "file_path": "benchmarks/real_world/Socket.idr",
+        "line_number": 259,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "percentage": 95,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Use of believe_me / idris_crash forging proof invariants without verification, risking segfaults.",
+      "evidence": [
+        {
+          "rule_name": "HAZARD_UNSAFE_BELIEVE_ME",
+          "weight": 0.95,
+          "description": "Use of 'believe_me' / 'idris_crash' bypasses type checker verification, risking runtime segfaults: '| Nothing => assert_total $ idris_crash \"INTERNAL ERROR: sendBytes -> somehow newBuffer failed\"'",
+          "location": "benchmarks/real_world/Socket.idr:259:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "monolithic_module_srp",
+      "category": "solid_principles",
+      "target_name": "Data.Fin",
+      "location": {
+        "file_path": "benchmarks/real_world/Fin.idr",
+        "line_number": 1,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.85,
+        "percentage": 85,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility.",
+      "evidence": [
+        {
+          "rule_name": "SOLID_SRP_MONOLITHIC_MODULE",
+          "weight": 0.85,
+          "description": "Module 'Data.Fin' defines 40 declarations (>=15), violating SRP; decompose proofs and types into separate modules",
+          "location": "benchmarks/real_world/Fin.idr:1:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "monolithic_module_srp",
+      "category": "solid_principles",
+      "target_name": "Network.Socket",
+      "location": {
+        "file_path": "benchmarks/real_world/Socket.idr",
+        "line_number": 1,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.85,
+        "percentage": 85,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility.",
+      "evidence": [
+        {
+          "rule_name": "SOLID_SRP_MONOLITHIC_MODULE",
+          "weight": 0.85,
+          "description": "Module 'Network.Socket' defines 16 declarations (>=15), violating SRP; decompose proofs and types into separate modules",
+          "location": "benchmarks/real_world/Socket.idr:1:1"
+        }
+      ]
+    },
+    {
+      "pattern_type": "monolithic_module_srp",
+      "category": "solid_principles",
+      "target_name": "Data.Vect",
+      "location": {
+        "file_path": "benchmarks/real_world/Vect.idr",
+        "line_number": 1,
+        "column_number": 1
+      },
+      "confidence": {
+        "score": 0.85,
+        "percentage": 85,
+        "level": "VERY_HIGH"
+      },
+      "summary": "Module declaring excessive types, proofs, and functions (>20), violating Single Responsibility.",
+      "evidence": [
+        {
+          "rule_name": "SOLID_SRP_MONOLITHIC_MODULE",
+          "weight": 0.85,
+          "description": "Module 'Data.Vect' defines 80 declarations (>=15), violating SRP; decompose proofs and types into separate modules",
+          "location": "benchmarks/real_world/Vect.idr:1:1"
+        }
+      ]
+    }
+  ]
+}
